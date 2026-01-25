@@ -1,51 +1,361 @@
 Complaint_ID,Complaint_Text,Category,Sentiment,Urgency
-1,"Garbage has not been collected for the last five days",Garbage Collection,Negative,High
-2,"Overflowing dustbin near my house causing foul smell",Overflowing Bin,Negative,High
-3,"Illegal dumping of waste behind the market area",Illegal Dumping,Negative,Medium
-4,"Street cleaning was done properly today",Sanitation,Positive,Low
-5,"Waste pickup is frequently delayed in my area",Garbage Collection,Negative,Medium
-6,"Open garbage attracting dogs and insects",Garbage Collection,Negative,High
-7,"Broken dustbin leading to waste on the road",Overflowing Bin,Negative,High
-8,"Drainage cleaning was done efficiently",Sanitation,Positive,Low
-9,"People dumping garbage near school illegally",Illegal Dumping,Negative,High
-10,"Garbage truck did not arrive this week",Garbage Collection,Negative,High
-11,"Bad odor due to uncollected waste",Garbage Collection,Negative,Medium
-12,"Area looks clean and well maintained",Sanitation,Positive,Low
-13,"Overflowing bin creating health risk",Overflowing Bin,Negative,High
-14,"Waste collection service is satisfactory",Garbage Collection,Positive,Low
-15,"Illegal dumping causing water blockage",Illegal Dumping,Negative,High
-16,"Garbage lying on road for many days",Garbage Collection,Negative,High
-17,"Street sanitation has improved recently",Sanitation,Positive,Low
-18,"Waste is not segregated properly",Garbage Collection,Negative,Medium
-19,"Plastic waste dumped near river",Illegal Dumping,Negative,High
-20,"Dustbin is full but not cleared yet",Overflowing Bin,Negative,Medium
-21,"Garbage collection skipped multiple days",Garbage Collection,Negative,High
-22,"Overflowing bins attracting stray animals",Overflowing Bin,Negative,High
-23,"Illegal waste dumping near residential area",Illegal Dumping,Negative,Medium
-24,"Sanitation workers cleaned the streets well",Sanitation,Positive,Low
-25,"Garbage piled up near bus stop",Garbage Collection,Negative,High
-26,"Waste bins are damaged and unusable",Overflowing Bin,Negative,Medium
-27,"Illegal dumping creating mosquito breeding",Illegal Dumping,Negative,High
-28,"Street cleaning schedule is regular",Sanitation,Positive,Low
-29,"Garbage not picked up after festival",Garbage Collection,Negative,High
-30,"Overflowing dustbins causing traffic issues",Overflowing Bin,Negative,High
-31,"Waste dumped behind hospital area",Illegal Dumping,Negative,High
-32,"Sanitation services are improving",Sanitation,Positive,Low
-33,"Garbage truck arrives very late",Garbage Collection,Negative,Medium
-34,"Overflowing bin spreading waste on road",Overflowing Bin,Negative,High
-35,"Illegal dumping of construction waste",Illegal Dumping,Negative,Medium
-36,"Clean streets after recent cleaning drive",Sanitation,Positive,Low
-37,"Garbage collection missed again today",Garbage Collection,Negative,High
-38,"Dustbin area smells very bad",Overflowing Bin,Negative,Medium
-39,"Illegal dumping near playground",Illegal Dumping,Negative,High
-40,"Street sanitation quality is good",Sanitation,Positive,Low
-41,"Garbage lying near shops for days",Garbage Collection,Negative,High
-42,"Overflowing bins causing health problems",Overflowing Bin,Negative,High
-43,"Illegal dumping affecting drainage",Illegal Dumping,Negative,High
-44,"Sanitation staff cleaned drains effectively",Sanitation,Positive,Low
-45,"Garbage pickup irregular in my locality",Garbage Collection,Negative,Medium
-46,"Dustbin not emptied on time",Overflowing Bin,Negative,Medium
-47,"Illegal dumping near water source",Illegal Dumping,Negative,High
-48,"Streets look clean and hygienic",Sanitation,Positive,Low
-49,"Garbage collection is very poor",Garbage Collection,Negative,High
-50,"Overflowing bins creating unhygienic conditions",Overflowing Bin,Negative,High
+1,Garbage has not been collected for the last five days,Garbage Collection,Negative,High
+2,Overflowing dustbin near my house causing foul smell,Overflowing Bin,Negative,High
+3,Illegal dumping of waste behind the market area,Illegal Dumping,Negative,Medium
+4,Street cleaning was done properly today,Sanitation,Positive,Low
+5,Waste pickup is frequently delayed in my area,Garbage Collection,Negative,Medium
+6,Open garbage attracting dogs and insects,Garbage Collection,Negative,High
+7,Broken dustbin leading to waste on the road,Overflowing Bin,Negative,High
+8,Drainage cleaning was done efficiently,Sanitation,Positive,Low
+9,People dumping garbage near school illegally,Illegal Dumping,Negative,High
+10,Garbage truck did not arrive this week,Garbage Collection,Negative,High
+11,Bad odor due to uncollected waste,Garbage Collection,Negative,Medium
+12,Area looks clean and well maintained,Sanitation,Positive,Low
+13,Overflowing bin creating health risk,Overflowing Bin,Negative,High
+14,Waste collection service is satisfactory,Garbage Collection,Positive,Low
+15,Illegal dumping causing water blockage,Illegal Dumping,Negative,High
+16,Garbage lying on road for many days,Garbage Collection,Negative,High
+17,Street sanitation has improved recently,Sanitation,Positive,Low
+18,Waste is not segregated properly,Garbage Collection,Negative,Medium
+19,Plastic waste dumped near river,Illegal Dumping,Negative,High
+20,Dustbin is full but not cleared yet,Overflowing Bin,Negative,Medium
+21,Garbage collection skipped multiple days,Garbage Collection,Negative,High
+22,Overflowing bins attracting stray animals,Overflowing Bin,Negative,High
+23,Illegal waste dumping near residential area,Illegal Dumping,Negative,Medium
+24,Sanitation workers cleaned the streets well,Sanitation,Positive,Low
+25,Garbage piled up near bus stop,Garbage Collection,Negative,High
+26,Waste bins are damaged and unusable,Overflowing Bin,Negative,Medium
+27,Illegal dumping creating mosquito breeding,Illegal Dumping,Negative,High
+28,Street cleaning schedule is regular,Sanitation,Positive,Low
+29,Garbage not picked up after festival,Garbage Collection,Negative,High
+30,Overflowing dustbins causing traffic issues,Overflowing Bin,Negative,High
+31,Waste dumped behind hospital area,Illegal Dumping,Negative,High
+32,Sanitation services are improving,Sanitation,Positive,Low
+33,Garbage truck arrives very late,Garbage Collection,Negative,Medium
+34,Overflowing bin spreading waste on road,Overflowing Bin,Negative,High
+35,Illegal dumping of construction waste,Illegal Dumping,Negative,Medium
+36,Clean streets after recent cleaning drive,Sanitation,Positive,Low
+37,Garbage collection missed again today,Garbage Collection,Negative,High
+38,Dustbin area smells very bad,Overflowing Bin,Negative,Medium
+39,Illegal dumping near playground,Illegal Dumping,Negative,High
+40,Street sanitation quality is good,Sanitation,Positive,Low
+41,Garbage lying near shops for days,Garbage Collection,Negative,High
+42,Overflowing bins causing health problems,Overflowing Bin,Negative,High
+43,Illegal dumping affecting drainage,Illegal Dumping,Negative,High
+44,Sanitation staff cleaned drains effectively,Sanitation,Positive,Low
+45,Garbage pickup irregular in my locality,Garbage Collection,Negative,Medium
+46,Dustbin not emptied on time,Overflowing Bin,Negative,Medium
+47,Illegal dumping near water source,Illegal Dumping,Negative,High
+48,Streets look clean and hygienic,Sanitation,Positive,Low
+49,Garbage collection is very poor,Garbage Collection,Negative,High
+50,Overflowing bins creating unhygienic conditions,Overflowing Bin,Negative,High
+51,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+52,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+53,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+54,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+55,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+56,Household waste is not being collected on time,Garbage Collection,Negative,Medium
+57,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+58,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+59,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+60,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+61,Household waste is not being collected on time,Garbage Collection,Negative,Medium
+62,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+63,Household waste is not being collected on time,Garbage Collection,Negative,Medium
+64,Household waste is not being collected on time,Garbage Collection,Negative,Medium
+65,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+66,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+67,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+68,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+69,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+70,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+71,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+72,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+73,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+74,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+75,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+76,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+77,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+78,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+79,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+80,Household waste is not being collected on time,Garbage Collection,Negative,Medium
+81,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+82,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+83,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+84,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+85,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+86,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+87,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+88,Household waste is not being collected on time,Garbage Collection,Negative,Medium
+89,Household waste is not being collected on time,Garbage Collection,Negative,Medium
+90,Household waste is not being collected on time,Garbage Collection,Negative,Medium
+91,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+92,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+93,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+94,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+95,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+96,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+97,Household waste is not being collected on time,Garbage Collection,Negative,Medium
+98,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+99,Household waste is not being collected on time,Garbage Collection,Negative,Medium
+100,Household waste is not being collected on time,Garbage Collection,Negative,Medium
+101,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+102,Household waste is not being collected on time,Garbage Collection,Negative,Medium
+103,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+104,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+105,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+106,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+107,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+108,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+109,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+110,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+111,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+112,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+113,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+114,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+115,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+116,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+117,Garbage collection service is irregular in my locality,Garbage Collection,Negative,Medium
+118,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+119,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+120,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+121,Garbage truck missed scheduled pickup,Garbage Collection,Negative,Medium
+122,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+123,Garbage collection vehicle did not arrive in my area,Garbage Collection,Negative,Medium
+124,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+125,Waste has not been collected for several days,Garbage Collection,Negative,Medium
+126,People are illegally dumping waste near the road,Illegal Dumping,Negative,Medium
+127,Unauthorized dumping of garbage observed,Illegal Dumping,Negative,Medium
+128,Unauthorized dumping of garbage observed,Illegal Dumping,Negative,Medium
+129,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+130,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+131,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+132,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+133,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+134,Unauthorized dumping of garbage observed,Illegal Dumping,Negative,Medium
+135,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+136,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+137,People are illegally dumping waste near the road,Illegal Dumping,Negative,Medium
+138,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+139,People are illegally dumping waste near the road,Illegal Dumping,Negative,Medium
+140,People are illegally dumping waste near the road,Illegal Dumping,Negative,Medium
+141,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+142,People are illegally dumping waste near the road,Illegal Dumping,Negative,Medium
+143,People are illegally dumping waste near the road,Illegal Dumping,Negative,Medium
+144,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+145,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+146,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+147,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+148,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+149,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+150,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+151,Unauthorized dumping of garbage observed,Illegal Dumping,Negative,Medium
+152,People are illegally dumping waste near the road,Illegal Dumping,Negative,Medium
+153,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+154,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+155,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+156,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+157,People are illegally dumping waste near the road,Illegal Dumping,Negative,Medium
+158,Unauthorized dumping of garbage observed,Illegal Dumping,Negative,Medium
+159,Unauthorized dumping of garbage observed,Illegal Dumping,Negative,Medium
+160,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+161,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+162,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+163,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+164,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+165,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+166,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+167,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+168,People are illegally dumping waste near the road,Illegal Dumping,Negative,Medium
+169,Unauthorized dumping of garbage observed,Illegal Dumping,Negative,Medium
+170,Unauthorized dumping of garbage observed,Illegal Dumping,Negative,Medium
+171,People are illegally dumping waste near the road,Illegal Dumping,Negative,Medium
+172,Unauthorized dumping of garbage observed,Illegal Dumping,Negative,Medium
+173,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+174,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+175,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+176,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+177,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+178,Unauthorized dumping of garbage observed,Illegal Dumping,Negative,Medium
+179,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+180,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+181,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+182,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+183,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+184,Unauthorized dumping of garbage observed,Illegal Dumping,Negative,Medium
+185,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+186,People are illegally dumping waste near the road,Illegal Dumping,Negative,Medium
+187,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+188,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+189,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+190,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+191,Someone is dumping waste illegally in open area,Illegal Dumping,Negative,Medium
+192,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+193,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+194,Unauthorized dumping of garbage observed,Illegal Dumping,Negative,Medium
+195,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+196,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+197,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+198,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+199,Construction waste is dumped illegally,Illegal Dumping,Negative,Medium
+200,Illegal dumping of household waste near houses,Illegal Dumping,Negative,Medium
+201,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+202,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+203,Garbage bin is full and spilling waste,Overflowing Bin,Negative,Medium
+204,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+205,Garbage bin is full and spilling waste,Overflowing Bin,Negative,Medium
+206,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+207,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+208,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+209,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+210,Dustbins are not emptied and overflowing,Overflowing Bin,Negative,Medium
+211,Garbage bin is full and spilling waste,Overflowing Bin,Negative,Medium
+212,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+213,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+214,Dustbins are not emptied and overflowing,Overflowing Bin,Negative,Medium
+215,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+216,Dustbins are not emptied and overflowing,Overflowing Bin,Negative,Medium
+217,Dustbins are not emptied and overflowing,Overflowing Bin,Negative,Medium
+218,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+219,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+220,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+221,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+222,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+223,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+224,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+225,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+226,Dustbins are not emptied and overflowing,Overflowing Bin,Negative,Medium
+227,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+228,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+229,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+230,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+231,Garbage bin is full and spilling waste,Overflowing Bin,Negative,Medium
+232,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+233,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+234,Garbage bin is full and spilling waste,Overflowing Bin,Negative,Medium
+235,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+236,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+237,Garbage bin is full and spilling waste,Overflowing Bin,Negative,Medium
+238,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+239,Dustbins are not emptied and overflowing,Overflowing Bin,Negative,Medium
+240,Dustbins are not emptied and overflowing,Overflowing Bin,Negative,Medium
+241,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+242,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+243,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+244,Dustbins are not emptied and overflowing,Overflowing Bin,Negative,Medium
+245,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+246,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+247,Dustbins are not emptied and overflowing,Overflowing Bin,Negative,Medium
+248,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+249,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+250,Dustbins are not emptied and overflowing,Overflowing Bin,Negative,Medium
+251,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+252,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+253,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+254,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+255,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+256,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+257,Dustbins are not emptied and overflowing,Overflowing Bin,Negative,Medium
+258,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+259,Dustbins are not emptied and overflowing,Overflowing Bin,Negative,Medium
+260,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+261,Garbage bin is full and spilling waste,Overflowing Bin,Negative,Medium
+262,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+263,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+264,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+265,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+266,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+267,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+268,Garbage bin is full and spilling waste,Overflowing Bin,Negative,Medium
+269,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+270,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+271,Overflowing bins causing bad smell,Overflowing Bin,Negative,Medium
+272,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+273,Bin overflow attracting animals,Overflowing Bin,Negative,Medium
+274,Dustbins are not emptied and overflowing,Overflowing Bin,Negative,Medium
+275,Public dustbin is overflowing,Overflowing Bin,Negative,Medium
+276,Lack of sanitation services in locality,Sanitation,Negative,Medium
+277,Poor sanitation causing health issues,Sanitation,Negative,Medium
+278,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+279,Drainage and sanitation problems observed,Sanitation,Negative,Medium
+280,Poor sanitation causing health issues,Sanitation,Negative,Medium
+281,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+282,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+283,Lack of sanitation services in locality,Sanitation,Negative,Medium
+284,Lack of sanitation services in locality,Sanitation,Negative,Medium
+285,Lack of sanitation services in locality,Sanitation,Negative,Medium
+286,Drainage and sanitation problems observed,Sanitation,Negative,Medium
+287,Poor sanitation causing health issues,Sanitation,Negative,Medium
+288,Lack of sanitation services in locality,Sanitation,Negative,Medium
+289,Drainage and sanitation problems observed,Sanitation,Negative,Medium
+290,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+291,Lack of sanitation services in locality,Sanitation,Negative,Medium
+292,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+293,Poor sanitation causing health issues,Sanitation,Negative,Medium
+294,Drainage and sanitation problems observed,Sanitation,Negative,Medium
+295,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+296,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+297,Poor sanitation causing health issues,Sanitation,Negative,Medium
+298,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+299,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+300,Drainage and sanitation problems observed,Sanitation,Negative,Medium
+301,Poor sanitation causing health issues,Sanitation,Negative,Medium
+302,Drainage and sanitation problems observed,Sanitation,Negative,Medium
+303,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+304,Poor sanitation causing health issues,Sanitation,Negative,Medium
+305,Poor sanitation causing health issues,Sanitation,Negative,Medium
+306,Poor sanitation causing health issues,Sanitation,Negative,Medium
+307,Poor sanitation causing health issues,Sanitation,Negative,Medium
+308,Lack of sanitation services in locality,Sanitation,Negative,Medium
+309,Poor sanitation causing health issues,Sanitation,Negative,Medium
+310,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+311,Lack of sanitation services in locality,Sanitation,Negative,Medium
+312,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+313,Lack of sanitation services in locality,Sanitation,Negative,Medium
+314,Poor sanitation causing health issues,Sanitation,Negative,Medium
+315,Poor sanitation causing health issues,Sanitation,Negative,Medium
+316,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+317,Lack of sanitation services in locality,Sanitation,Negative,Medium
+318,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+319,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+320,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+321,Drainage and sanitation problems observed,Sanitation,Negative,Medium
+322,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+323,Poor sanitation causing health issues,Sanitation,Negative,Medium
+324,Poor sanitation causing health issues,Sanitation,Negative,Medium
+325,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+326,Drainage and sanitation problems observed,Sanitation,Negative,Medium
+327,Drainage and sanitation problems observed,Sanitation,Negative,Medium
+328,Drainage and sanitation problems observed,Sanitation,Negative,Medium
+329,Lack of sanitation services in locality,Sanitation,Negative,Medium
+330,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+331,Lack of sanitation services in locality,Sanitation,Negative,Medium
+332,Lack of sanitation services in locality,Sanitation,Negative,Medium
+333,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+334,Lack of sanitation services in locality,Sanitation,Negative,Medium
+335,Lack of sanitation services in locality,Sanitation,Negative,Medium
+336,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+337,Drainage and sanitation problems observed,Sanitation,Negative,Medium
+338,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+339,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+340,Lack of sanitation services in locality,Sanitation,Negative,Medium
+341,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+342,Lack of sanitation services in locality,Sanitation,Negative,Medium
+343,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+344,Drainage and sanitation problems observed,Sanitation,Negative,Medium
+345,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+346,Lack of sanitation services in locality,Sanitation,Negative,Medium
+347,Unhygienic conditions near public toilet,Sanitation,Negative,Medium
+348,Poor sanitation causing health issues,Sanitation,Negative,Medium
+349,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+350,Area is very dirty and unhygienic,Sanitation,Negative,Medium
+351,A person is throwing waste illegally near my house,Illegal Dumping,Negative,Medium
+352,Someone is throwing garbage in an open public area,Illegal Dumping,Negative,Medium
+353,People are throwing household waste on the roadside,Illegal Dumping,Negative,Medium
+354,A man was seen throwing garbage in an empty plot,Illegal Dumping,Negative,Medium
+355,Throwing waste in public places near my area,Illegal Dumping,Negative,Medium
+356,Illegal disposal of waste observed near the park,Illegal Dumping,Negative,Medium
+357,Garbage is being thrown in non-designated areas,Illegal Dumping,Negative,Medium
+358,Unauthorized throwing of waste beside the road,Illegal Dumping,Negative,Medium
+359,People dumping garbage openly in residential area,Illegal Dumping,Negative,Medium
+360,Waste is being thrown illegally behind buildings,Illegal Dumping,Negative,Medium
