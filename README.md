@@ -58,3 +58,10 @@ This dashboard functions as an **operational interface**, enabling non-technical
 ### Step 1: Install dependencies
 ```bash
 pip install streamlit pandas scikit-learn nltk joblib
+
+**### Step 2: Run the Streamlit application**
+```bash
+streamlit run app.py
+
+**Step 3: Use the Dashboard**
+Once the application starts, open the local URL shown in the terminal (usually http://localhost:8501) and enter a waste management complaint in the input box.
