@@ -52,16 +52,6 @@ An interactive Streamlit-based dashboard is implemented to provide real-time com
 This dashboard functions as an **operational interface**, enabling non-technical users to interact with the trained models easily.
 
 ---
-
-## ▶️ How to Run the Dashboard Locally
-
-### Step 1: Install dependencies
-```bash
-pip install streamlit pandas scikit-learn nltk joblib
-
-**### Step 2: Run the Streamlit application**
-```bash
-streamlit run app.py
-
-**Step 3: Use the Dashboard**
-Once the application starts, open the local URL shown in the terminal (usually http://localhost:8501) and enter a waste management complaint in the input box.
+## 🌐 Live Dashboard
+The deployed Streamlit application can be accessed here:
+https://automated-waste-complaint-nlp-45wmodmt7svgcibyh69iud.streamlit.app/#prediction-result
