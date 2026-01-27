@@ -1,35 +1,60 @@
 # Automated Waste Management Complaint Analysis using NLP
 
-This project implements an NLP-based system to automatically analyze and classify waste management complaints.
+## 📌 Project Overview
+This project presents an automated system for analyzing waste management complaints submitted by citizens. Using Natural Language Processing (NLP) techniques and machine learning models, the system classifies complaints into relevant categories, detects sentiment, and determines urgency levels to assist municipal authorities in prioritizing responses.
 
-## Features
-- Complaint category classification using TF-IDF + Naive Bayes
-- Sentiment analysis using Logistic Regression
-- Rule-based urgency detection
-- Automatic dataset update with new complaints
+---
 
-## Dataset
-- The dataset consists of approximately **300+ waste management complaints**
-- Categories include:
-  - Garbage Collection
-  - Illegal Dumping
-  - Overflowing Bin
-  - Sanitation
-- The dataset was expanded to improve multi-class category classification performance
+## 🎯 Objectives
+- Automate classification of waste-related complaints
+- Identify sentiment associated with complaints
+- Detect urgency to help prioritize critical issues
+- Provide an interactive interface for real-time analysis
 
-## Technologies Used
+---
+
+## ⚙️ Technologies Used
 - Python
-- Pandas, NumPy
+- Natural Language Processing (NLP)
+- TF-IDF Vectorization
+- Multinomial Naive Bayes (Category Classification)
+- Logistic Regression (Sentiment Analysis)
+- Streamlit (Dashboard Interface)
 - Scikit-learn
 - NLTK
-- Jupyter / Google Colab
+- GitHub (Version Control)
 
-## How to Run
-1. Upload the dataset (`complaints_310.csv`)
-2. Open `waste_complaint_model.ipynb`
-3. Run all cells
-4. Enter a complaint to get predictions
+---
 
-## Notes
-- The model uses TF-IDF with n-grams for improved phrase-level understanding
-- Sarcasm detection is a known limitation
+## 🧠 System Functionality
+The system performs the following tasks:
+- **Text Preprocessing**: Cleaning, tokenization, stopword removal
+- **Category Classification**: Identifies complaint type (e.g., Garbage Collection, Illegal Dumping, Overflowing Bin, Sanitation)
+- **Sentiment Analysis**: Classifies sentiment as Positive or Negative
+- **Urgency Detection**: Determines urgency level (Low / Medium / High) using rule-based logic
+
+---
+
+## 📊 Dataset
+The dataset consists of labeled waste management complaints used to train and evaluate the NLP models. It includes complaint text, category labels, sentiment labels, and urgency indicators.
+
+---
+
+## 🖥️ Streamlit Dashboard
+An interactive Streamlit-based dashboard is implemented to provide real-time complaint analysis without requiring programming knowledge.
+
+### Dashboard Capabilities
+- Accepts complaint text as user input
+- Displays predicted complaint category
+- Displays sentiment (Positive / Negative)
+- Displays urgency level (Low / Medium / High)
+
+This dashboard functions as an **operational interface**, enabling non-technical users to interact with the trained models easily.
+
+---
+
+## ▶️ How to Run the Dashboard Locally
+
+### Step 1: Install dependencies
+```bash
+pip install streamlit pandas scikit-learn nltk joblib
