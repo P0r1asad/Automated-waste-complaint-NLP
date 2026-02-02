@@ -54,4 +54,4 @@ This dashboard functions as an **operational interface**, enabling non-technical
 ---
 ## 🌐 Live Dashboard
 The deployed Streamlit application can be accessed here:
-https://automated-waste-complaint-nlp-45wmodmt7svgcibyh69iud.streamlit.app/#prediction-result
+(https://automated-waste-complaint-nlp-45wmodmt7svgcibyh69iud.streamlit.app)
